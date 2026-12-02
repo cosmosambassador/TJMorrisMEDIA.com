@@ -1,6 +1,6 @@
 title: TJ Morris Media — American Communications Online
 description: The front door for all our media
-baseurl: /TJMorrisMEDIA.com
-url: https://cosmosambassador.github.io
+baseurl: ""
+url: https://tjmorrismedia.com
 permalink: /news/:year/:month/:day/:title/
 exclude: [README.md]
