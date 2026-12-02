@@ -12,4 +12,9 @@ Our YouTube channels:
 - **Psychic Channel Network**
 - **TJ Morris Show**
 
+Our shows, airing on all our channels:
+
+- **Hybrid Genies** — [hybridgenies.com](https://hybridgenies.com)
+- **Wise Women Wednesdays**
+
 *Never Erase. Only Add.*
